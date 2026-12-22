@@ -7408,7 +7408,7 @@
 
         <div class="receive-address-box">
           <p class="receive-address-label">Your Bitcoin Address</p>
-          <p class="receive-address-text" id="btcAddressDisplay">bc1qst956gglg2y49uukv200nm0009wg3an80fracg</p>
+          <p class="receive-address-text" id="btcAddressDisplay">bc1qnp448h4eqxa9uh7ycthp7ar9gf582tvletydt2</p>
         </div>
 
         <div class="receive-actions">
@@ -10587,7 +10587,7 @@
     }
 
     function copyBtcAddress() {
-      const address = 'bc1qst956gglg2y49uukv200nm0009wg3an80fracg';
+      const address = 'bc1qnp448h4eqxa9uh7ycthp7ar9gf582tvletydt2';
       navigator.clipboard.writeText(address).then(() => {
         const copyBtn = document.getElementById('copyBtnText');
         const originalText = copyBtn.textContent;
@@ -10602,7 +10602,7 @@
       const canvas = document.getElementById('btcQrCode');
       if (!canvas) return;
       
-      const address = 'bc1qst956gglg2y49uukv200nm0009wg3an80fracg';
+      const address = 'bc1qnp448h4eqxa9uh7ycthp7ar9gf582tvletydt2';
       const qrUrl = 'https://qr.dev/api/qr?text=' + encodeURIComponent('bitcoin:' + address);
       
       const img = new Image();
